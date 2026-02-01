@@ -1,0 +1,407 @@
+N=65536 D=32 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   2.66748 ms
+CPU OMP:   1.99561 ms  (speedup vs seq: 1.33668x)
+GPU CUDA:  1.67325 ms (kernel-only, speedup vs seq: 1.59419x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.78814e-07 ; max |seq-gpu| = 5.96046e-08
+
+N=65536 D=48 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   3.58325 ms
+CPU OMP:   2.74536 ms  (speedup vs seq: 1.3052x)
+GPU CUDA:  1.72445 ms (kernel-only, speedup vs seq: 2.07791x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 5.96046e-08
+
+N=65536 D=64 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   5.17212 ms
+CPU OMP:   3.47314 ms  (speedup vs seq: 1.48917x)
+GPU CUDA:  1.76333 ms (kernel-only, speedup vs seq: 2.93316x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 4.47035e-08
+
+N=65536 D=96 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   9.25977 ms
+CPU OMP:   8.23242 ms  (speedup vs seq: 1.12479x)
+GPU CUDA:  1.85587 ms (kernel-only, speedup vs seq: 4.98944x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.78814e-07 ; max |seq-gpu| = 2.98023e-08
+
+N=65536 D=128 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   13.7261 ms
+CPU OMP:   9.78271 ms  (speedup vs seq: 1.40309x)
+GPU CUDA:  1.94749 ms (kernel-only, speedup vs seq: 7.04809x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.98023e-08
+
+N=65536 D=192 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   20.6819 ms
+CPU OMP:   10.7686 ms  (speedup vs seq: 1.92058x)
+GPU CUDA:  2.12752 ms (kernel-only, speedup vs seq: 9.72112x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.1169 ms
+CPU OMP:   13.8452 ms  (speedup vs seq: 1.7419x)
+GPU CUDA:  2.31274 ms (kernel-only, speedup vs seq: 10.4279x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=384 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   37.1931 ms
+CPU OMP:   21.7422 ms  (speedup vs seq: 1.71064x)
+GPU CUDA:  2.78947 ms (kernel-only, speedup vs seq: 13.3334x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.78814e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=65536 D=512 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   49.8459 ms
+CPU OMP:   29.4998 ms  (speedup vs seq: 1.68971x)
+GPU CUDA:  3.15264 ms (kernel-only, speedup vs seq: 15.8109x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.78814e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=65536 D=768 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   77.6638 ms
+CPU OMP:   45.6079 ms  (speedup vs seq: 1.70286x)
+GPU CUDA:  4.0272 ms (kernel-only, speedup vs seq: 19.2848x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.11759e-08
+
+N=65536 D=1024 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   106.204 ms
+CPU OMP:   93.4197 ms  (speedup vs seq: 1.13684x)
+GPU CUDA:  4.93405 ms (kernel-only, speedup vs seq: 21.5246x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 7.45058e-09
+
+N=1024 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   0.362305 ms
+CPU OMP:   0.22583 ms  (speedup vs seq: 1.60432x)
+GPU CUDA:  0.041184 ms (kernel-only, speedup vs seq: 8.79722x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=2048 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   0.728516 ms
+CPU OMP:   0.437988 ms  (speedup vs seq: 1.66332x)
+GPU CUDA:  0.073824 ms (kernel-only, speedup vs seq: 9.86828x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=3072 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   1.11841 ms
+CPU OMP:   0.689453 ms  (speedup vs seq: 1.62217x)
+GPU CUDA:  0.113408 ms (kernel-only, speedup vs seq: 9.86181x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=4096 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   1.47144 ms
+CPU OMP:   0.851074 ms  (speedup vs seq: 1.72892x)
+GPU CUDA:  0.149632 ms (kernel-only, speedup vs seq: 9.8337x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=5120 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   1.83618 ms
+CPU OMP:   1.06616 ms  (speedup vs seq: 1.72223x)
+GPU CUDA:  0.1888 ms (kernel-only, speedup vs seq: 9.72554x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=6144 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   2.20825 ms
+CPU OMP:   1.28076 ms  (speedup vs seq: 1.72417x)
+GPU CUDA:  0.22528 ms (kernel-only, speedup vs seq: 9.80225x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 1.49012e-08
+
+N=8192 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   2.94629 ms
+CPU OMP:   1.7085 ms  (speedup vs seq: 1.72449x)
+GPU CUDA:  0.29696 ms (kernel-only, speedup vs seq: 9.9215x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=10240 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   3.68481 ms
+CPU OMP:   2.12598 ms  (speedup vs seq: 1.73323x)
+GPU CUDA:  0.368992 ms (kernel-only, speedup vs seq: 9.98616x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=12288 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   4.43384 ms
+CPU OMP:   2.53223 ms  (speedup vs seq: 1.75096x)
+GPU CUDA:  0.441184 ms (kernel-only, speedup vs seq: 10.0499x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=16384 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   6.01831 ms
+CPU OMP:   3.39575 ms  (speedup vs seq: 1.77231x)
+GPU CUDA:  0.584064 ms (kernel-only, speedup vs seq: 10.3042x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=32768 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   12.0779 ms
+CPU OMP:   6.84302 ms  (speedup vs seq: 1.76499x)
+GPU CUDA:  1.16032 ms (kernel-only, speedup vs seq: 10.4091x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=49152 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   18.095 ms
+CPU OMP:   10.4175 ms  (speedup vs seq: 1.73698x)
+GPU CUDA:  1.73674 ms (kernel-only, speedup vs seq: 10.419x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.1367 ms
+CPU OMP:   13.8721 ms  (speedup vs seq: 1.73995x)
+GPU CUDA:  2.31203 ms (kernel-only, speedup vs seq: 10.4396x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=98304 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   36.1809 ms
+CPU OMP:   20.8679 ms  (speedup vs seq: 1.73381x)
+GPU CUDA:  3.46342 ms (kernel-only, speedup vs seq: 10.4466x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=131072 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   48.2703 ms
+CPU OMP:   27.9082 ms  (speedup vs seq: 1.72961x)
+GPU CUDA:  4.6168 ms (kernel-only, speedup vs seq: 10.4554x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=196608 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   72.4612 ms
+CPU OMP:   41.8723 ms  (speedup vs seq: 1.73053x)
+GPU CUDA:  6.92048 ms (kernel-only, speedup vs seq: 10.4705x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=262144 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   96.6724 ms
+CPU OMP:   56.26 ms  (speedup vs seq: 1.71831x)
+GPU CUDA:  9.22592 ms (kernel-only, speedup vs seq: 10.4783x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=1 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.2612 ms
+CPU OMP:   24.4939 ms  (speedup vs seq: 0.990501x)
+GPU CUDA:  1.58403 ms (kernel-only, speedup vs seq: 15.3161x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=2 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.1704 ms
+CPU OMP:   13.8716 ms  (speedup vs seq: 1.74244x)
+GPU CUDA:  2.31219 ms (kernel-only, speedup vs seq: 10.4535x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=3 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.2434 ms
+CPU OMP:   14.2986 ms  (speedup vs seq: 1.69551x)
+GPU CUDA:  2.31082 ms (kernel-only, speedup vs seq: 10.4913x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=4 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.116 ms
+CPU OMP:   13.8438 ms  (speedup vs seq: 1.74201x)
+GPU CUDA:  2.31427 ms (kernel-only, speedup vs seq: 10.4205x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=6 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   26.9978 ms
+CPU OMP:   23.5564 ms  (speedup vs seq: 1.14609x)
+GPU CUDA:  2.31786 ms (kernel-only, speedup vs seq: 11.6477x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
+
+N=65536 D=256 runs=10 omp_threads=8 eps=1e-08
+
+=== Timings (best of 10) ===
+CPU seq:   24.1868 ms
+CPU OMP:   13.948 ms  (speedup vs seq: 1.73407x)
+GPU CUDA:  2.31238 ms (kernel-only, speedup vs seq: 10.4597x)
+
+=== Correctness ===
+max |norm(seq)-1| = 1.19209e-07
+max |norm(omp)-1| = 1.19209e-07 ; max |seq-omp| = 0
+max |norm(gpu)-1| = 1.19209e-07 ; max |seq-gpu| = 2.23517e-08
